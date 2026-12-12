@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HidPad · 蓝牙触控板</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:#0e1117;color:#e8ecf1;line-height:1.65;padding:0 0 60px}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding:52px 0 28px;text-align:center;background:radial-gradient(circle at 50% 0%,#1c2c4a 0%,#0e1117 70%)}
+.logo{font-size:56px;line-height:1;margin-bottom:12px}
+h1{font-size:30px;font-weight:800;letter-spacing:.5px}
+h1 span{background:linear-gradient(90deg,#5eead4,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#94a3b8;font-size:15px;margin-top:8px}
+.badge{display:inline-block;margin-top:14px;padding:4px 12px;border-radius:20px;background:#1e293b;
+  border:1px solid #334155;color:#5eead4;font-size:12px;font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:17px;
+  border-radius:14px;text-decoration:none;font-size:17px;font-weight:800;margin:22px 0 8px;
+  background:linear-gradient(135deg,#14b8a6,#3b82f6);color:#fff;
+  box-shadow:0 8px 24px rgba(20,184,166,.3);transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn small{display:block;font-size:12px;font-weight:500;opacity:.9}
+.ver{text-align:center;color:#64748b;font-size:12px;margin-bottom:34px}
+h2{font-size:18px;color:#5eead4;margin:34px 0 14px;padding-left:11px;border-left:3px solid #14b8a6}
+.step{display:flex;gap:13px;background:#161c26;border:1px solid #232c3a;border-radius:12px;
+  padding:14px 16px;margin-bottom:10px}
+.num{flex:0 0 26px;height:26px;border-radius:50%;background:#134e4a;color:#5eead4;
+  font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step p{font-size:14px;color:#cbd5e1}
+.step p b{color:#fff}
+.tip{background:#1a2230;border:1px solid #2b3a4d;border-radius:12px;padding:14px 16px;margin-bottom:10px;font-size:14px;color:#cbd5e1}
+.tip b{color:#fbbf24}
+details{background:#161c26;border:1px solid #232c3a;border-radius:12px;padding:13px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;font-size:14px;color:#e2e8f0}
+details p{font-size:13px;color:#94a3b8;margin-top:10px}
+footer{text-align:center;color:#475569;font-size:12px;margin-top:40px;padding-top:20px;border-top:1px solid #232c3a}
+a{color:#60a5fa}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">🖱️</div>
+    <h1><span>HidPad</span> · 蓝牙触控板</h1>
+    <div class="sub">把旧安卓手机，变成一台蓝牙鼠标</div>
+    <div class="badge">✅ v1.1 · 修复蓝牙连接问题</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <a class="btn" href="https://github.com/Shan-ui721/HidPad/releases/download/v1.1/HidPad-v1.1.apk">
+    ⬇️ 下载最新版 APK
+    <small>Android 9+ · 约 30 KB · 无需 root</small>
+  </a>
+  <div class="ver">当前版本 v1.1 ／ 旧版 v1.0（蓝牙连接失败）请勿使用</div>
+
+  <h2>它能干什么</h2>
+  <div class="tip">把吃灰的旧手机变成<b>蓝牙鼠标</b>，去控制另一台手机或平板。被控设备<b>不用装任何软件</b>——系统把它当成普通蓝牙鼠标，配对后自动出现指针。</div>
+  <div class="tip">单指滑动移动指针，双指滚动，底部有左键／中键／右键三个按钮。</div>
+
+  <h2>怎么用（4 步）</h2>
+  <div class="step"><div class="num">1</div><p>在<b>旧手机</b>上安装 APK 并打开，App 会注册成名为 <b>Nebula Pad</b> 的蓝牙鼠标</p></div>
+  <div class="step"><div class="num">2</div><p><b>被控手机</b>：设置 → 蓝牙 → 搜索设备 → 配对 <b>Nebula Pad</b></p></div>
+  <div class="step"><div class="num">3</div><p>回到 App 点<b>「连接」</b>，选中刚才那台被控设备</p></div>
+  <div class="step"><div class="num">4</div><p>连上后被控端自动出现鼠标指针，开始滑动吧 🎉</p></div>
+
+  <h2>常见问题</h2>
+  <details><summary>装上了但连不上蓝牙？</summary><p>v1.0 有权限申请顺序的 bug（Android 12+ 会失败），<b>请务必用 v1.1</b>。v1.1 已改为「先申请权限 → 再初始化蓝牙」。如果还不行，检查系统设置里是否已把「附近的设备／蓝牙」权限授予该 App。</p></details>
+  <details><summary>被控端可以是苹果手机吗？</summary><p><b>不行。</b>iOS 不支持蓝牙 HID 鼠标输入。被控端需要 Android 8+ 或电脑。</p></details>
+  <details><summary>提示「注册失败」？</summary><p>部分厂商 ROM 阉割了 Bluetooth HID Device 功能，这类系统用不了。发送端需要 Android 9+。</p></details>
+  <details><summary>需要 root 吗？</summary><p>不需要。用的是 Android 9 起开放的 <code>BluetoothHidDevice</code> 官方 API。</p></details>
+
+  <h2>其他</h2>
+  <div class="tip">📦 <a href="https://github.com/Shan-ui721/HidPad">查看源码仓库</a> · 使用 aapt2 + javac + d8 + zipalign + apksigner 离线构建，不依赖 Gradle</div>
+
+  <footer>ima.copilot 构建 · Shan-ui721/HidPad</footer>
+</div>
+</body>
+</html>
